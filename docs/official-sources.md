@@ -21,3 +21,12 @@ A homepage usa embeds e links para publicações oficiais, em vez de screenshots
 - `assets/instagram/brand-talent-impact.jpg` — conteúdo sobre ligação entre marcas e talentos.
 
 Os ficheiros foram recolhidos a partir do perfil autenticado disponibilizado pelo proprietário da marca e são usados como material editorial do site. Cada cartão mantém também um link para a publicação original no Instagram.
+
+## Vídeos locais
+
+- `assets/video/origem-agencia.mp4` — Reel DgFbHC6R4_B.
+- `assets/video/consultoria.mp4` — Reel DfhJ8v1xG4W.
+- `assets/video/agenciamento.mp4` — Reel DdV01ZyP96A.
+- `assets/video/bastidores.mp4` — Reel De_tsiPI4Bd.
+
+Os vídeos foram descarregados como MP4, reencodados para reprodução web e acompanhados por posters locais responsivos. A galeria reproduz os ficheiros do repositório sem exigir navegação para o Instagram.

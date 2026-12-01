@@ -14,3 +14,6 @@
 - [x] Usar assets públicos identificáveis da Arquétipo Digital/Jessie Madalena, recolhidos com sessão autorizada, registando fontes e links oficiais.
 - [x] Substituir embeds vazios do Instagram na primeira dobra e no portefólio por imagens locais reais, mantendo os links para as publicações originais.
 - [x] Preparar o projeto para checkpoint no repositório canónico e futura ligação/publicação via GitHub.
+
+- [x] Descarregar e optimizar vídeos oficiais em MP4, servir a reprodução directamente no site e preparar posters locais para desktop e mobile.
+- [x] Ajustar o enquadramento responsivo dos vídeos para evitar cortes indevidos em ecrãs pequenos.

@@ -118,3 +118,16 @@
 .hero-photo-small.brand-photo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.65rem;padding:1rem;background:radial-gradient(circle at 35% 20%,rgba(192,96,255,.7),transparent 42%),linear-gradient(145deg,#3f0f88,#100624 78%);border-color:rgba(255,255,255,.42)}
 .hero-photo-small.brand-photo img{position:relative;z-index:2;width:82%;height:auto;max-height:none;object-fit:contain;object-position:center;filter:none;opacity:.98}
 .hero-photo-small.brand-photo span{position:relative;z-index:2;color:#fff;text-align:center;font:600 .52rem/1.05 var(--mono);letter-spacing:.12em}
+
+
+/* Official horizontal lockup in the top navigation, matching the reference identity. */
+.brand-lockup{gap:.62rem;white-space:nowrap}
+.brand-lockup img{width:3.05rem;height:1.25rem;object-fit:contain;object-position:center;filter:none;opacity:.98}
+.brand-lockup span{color:#fff;font:600 .82rem/1 var(--display);letter-spacing:-.035em}
+.site-header .brand-lockup span{font-size:.82rem}
+.site-footer .brand-lockup span{font-size:.78rem}
+@media(max-width:680px){
+  .brand-lockup{gap:.45rem}
+  .brand-lockup img{width:2.65rem;height:1.08rem}
+  .brand-lockup span{font-size:.7rem!important}
+}

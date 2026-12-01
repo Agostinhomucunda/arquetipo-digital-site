@@ -1,123 +1,66 @@
+const official = {
+  profile: 'https://www.instagram.com/arquetipodigital.ao/',
+  hero: 'https://www.instagram.com/jessimadalena/reel/DgFbHC6R4_B/',
+  strategy: 'https://www.instagram.com/jessimadalena/reel/DfhJ8v1xG4W/',
+  talent: 'https://www.instagram.com/arquetipodigital.ao/reel/DdV01ZyP96A/',
+};
+
 const services = [
-  { number: '01', title: 'Estratégia & consultoria', text: 'Clareza para decidir onde estar, como falar e o que fazer a seguir.', tags: ['Posicionamento', 'Planeamento', 'Consultoria'], tone: 'lilac' },
-  { number: '02', title: 'Branding', text: 'Identidades com personalidade, direção e espaço para crescer.', tags: ['Identidade', 'Direção criativa', 'Brand voice'], tone: 'ink' },
-  { number: '03', title: 'Social media', text: 'Presença consistente, pensada para a cultura e o ritmo de Angola.', tags: ['Conteúdo', 'Calendário', 'Community'], tone: 'lime' },
-  { number: '04', title: 'Conteúdo & edição', text: 'Da ideia ao corte final: conteúdo que prende, explica e fica.', tags: ['Reels', 'Vídeo', 'Edição'], tone: 'rose' },
-  { number: '05', title: 'Campanhas', text: 'Conceitos e ativações que aproximam marcas de pessoas reais.', tags: ['Influência', 'Ativações', 'Media'], tone: 'blue' },
-  { number: '06', title: 'Agenciamento & carreiras', text: 'Estratégia para talentos transformarem presença em percurso.', tags: ['Gestão', 'Negociação', 'Prospecção'], tone: 'sand' },
+  ['01', 'Produção de conteúdo', 'Conteúdo com direção, propósito e identidade para marcas e pessoas.'],
+  ['02', 'Gestão de social media', 'Presença consistente, estratégia editorial e relação com a comunidade.'],
+  ['03', 'Gestão de carreiras', 'Acompanhamento de talentos para transformar influência em percurso.'],
+  ['04', 'Estratégia e consultoria', 'Clareza para tomar decisões melhores no universo digital.'],
+  ['05', 'Campanhas e marcas', 'Negociação e gestão de campanhas que conectam pessoas e negócios.'],
+  ['06', 'Edição e prospecção', 'Da edição final à procura activa das próximas oportunidades.'],
 ];
 
-const projects = [
-  { title: 'Campanhas que aproximam', meta: 'Campanhas / Influência', text: 'Ligamos marcas a pessoas com voz, contexto e capacidade de criar conversa.', image: './assets/source/DgFbHC6R4_B.jpg', type: 'conteudo', accent: 'violet' },
-  { title: 'Presença com personalidade', meta: 'Agenciamento / Talentos', text: 'Acompanhamos carreiras e criamos espaço para o talento ser reconhecido.', image: './assets/source/DdV01ZyP96A.jpg', type: 'talentos', accent: 'lime' },
-  { title: 'Marketing sem tradução', meta: 'Estratégia / Social media', text: 'Pensamos comunicação para o lugar onde as marcas realmente vivem.', image: './assets/source/DfhJ8v1xG4W.jpg', type: 'estrategia', accent: 'rose' },
+const media = [
+  { label: 'Conteúdo & carreira', title: 'O universo digital começa aqui.', text: 'Publicação oficial da Jessie Madalena sobre a origem da agência e os serviços confirmados.', href: official.hero, embed: 'https://www.instagram.com/reel/DgFbHC6R4_B/embed/' },
+  { label: 'Consultoria & campanhas', title: 'Marketing em Angola é confiança.', text: 'Conteúdo oficial sobre consultoria, agenciamento, campanhas e gestão de social media.', href: official.strategy, embed: 'https://www.instagram.com/reel/DfhJ8v1xG4W/embed/' },
+  { label: 'Agenciamento', title: 'Uma nova era começa agora.', text: 'Publicação oficial ligada ao trabalho de agenciamento e parcerias da Arquétipo Digital.', href: official.talent, embed: 'https://www.instagram.com/reel/DdV01ZyP96A/embed/' },
 ];
 
-function icon(name) {
-  const icons = {
-    arrow: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M10 4l6 6-6 6"/></svg>',
-    play: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 9 6-9 6V4Z"/></svg>',
-    plus: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg>',
-    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
-    tiktok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v10.2a4.8 4.8 0 1 1-4-4.73v3.05a1.8 1.8 0 1 0 1.8 1.68V4H14Zm0 0c.5 1.63 1.55 2.62 3.4 2.84v2.14C15.85 8.84 14.72 8.2 14 7.5V4Z"/></svg>',
-    linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.7A1.7 1.7 0 1 0 5.2 5.3a1.7 1.7 0 0 0 0 3.4ZM3.7 10.2h3v9.5h-3v-9.5ZM9 10.2h2.9v1.3h.04c.4-.76 1.38-1.57 2.85-1.57 3.05 0 3.62 2 3.62 4.6v5.16h-3v-4.58c0-1.1-.02-2.52-1.54-2.52-1.55 0-1.78 1.2-1.78 2.44v4.66H9v-9.5Z"/></svg>',
-  };
-  return icons[name] || '';
-}
-
-function serviceMarkup(service) {
-  return `<article class="service-card service-${service.tone}">
-    <span class="service-number">${service.number}</span>
-    <div class="service-main"><h3>${service.title}</h3><p>${service.text}</p></div>
-    <div class="service-tags">${service.tags.map((tag) => `<span>${tag}</span>`).join('')}</div>
-    <span class="service-plus">${icon('plus')}</span>
-  </article>`;
-}
-
-function projectMarkup(project) {
-  return `<article class="project-card project-${project.accent}" data-project-type="${project.type}">
-    <div class="project-image"><img src="${project.image}" alt="Imagem editorial associada a ${project.title}" loading="lazy" /><span class="project-arrow">${icon('arrow')}</span></div>
-    <div class="project-copy"><p class="eyebrow">${project.meta}</p><h3>${project.title}</h3><p>${project.text}</p><a href="#contacto" class="text-link">Ver possibilidade <span>${icon('arrow')}</span></a></div>
-  </article>`;
-}
+function arrow() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>'; }
+function plus() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg>'; }
+function play() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 10 6-10 6V6Z"/></svg>'; }
+function instagram() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>'; }
+function serviceCard([number, title, text]) { return `<article class="service-card"><span class="service-number">${number}</span><div><h3>${title}</h3><p>${text}</p></div><span class="service-plus">${plus()}</span></article>`; }
+function mediaCard(item, index) { return `<article class="media-card" data-category="${index === 0 ? 'videos' : index === 1 ? 'campanhas' : 'talentos'}"><div class="media-frame"><iframe loading="lazy" src="${item.embed}" title="${item.title}" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe><a class="media-overlay" href="${item.href}" target="_blank" rel="noreferrer"><span>${play()}</span><b>Ver publicação oficial</b></a></div><div class="media-copy"><p class="eyebrow">${item.label}</p><h3>${item.title}</h3><p>${item.text}</p><a class="inline-link" href="${item.href}" target="_blank" rel="noreferrer">Abrir no Instagram ${arrow()}</a></div></article>`; }
 
 function render() {
   document.querySelector('#root').innerHTML = `
-    <div class="site-shell">
-      <header class="site-header" id="topo">
-        <a class="brand" href="#topo" aria-label="Arquétipo Digital — início">
-          <span class="brand-mark">A<span>°</span></span><span class="brand-name">ARQUÉTIPO<br><em>DIGITAL</em></span>
-        </a>
-        <nav class="main-nav" aria-label="Navegação principal">
-          <a href="#servicos">Serviços</a><a href="#projetos">Projectos</a><a href="#sobre">Sobre nós</a><a href="#contacto">Contacto</a>
-        </nav>
-        <a class="header-cta" href="#contacto">Vamos construir <span>${icon('arrow')}</span></a>
+    <div class="app-shell">
+      <header class="site-header" id="inicio">
+        <a class="brand" href="#inicio" aria-label="Arquétipo Digital, início"><img src="./assets/arquetipo-logo-reference.png" alt="Arquétipo Digital" /></a>
+        <nav class="main-nav" aria-label="Navegação principal"><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#projetos">Projectos</a><a href="#contacto">Contacto</a></nav>
+        <a class="header-cta" href="#contacto">Junta-te à ideia ${arrow()}</a>
         <button class="menu-button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
       </header>
 
       <main>
-        <section class="hero section-padding" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> Agência de estratégia & influência · Luanda</p>
-            <h1 id="hero-title">Da influência<br /><span>à referência.</span></h1>
-            <p class="hero-lede">Estratégia, conteúdo e pessoas para marcas que querem ser lembradas — não apenas vistas.</p>
-            <div class="hero-actions"><a class="button button-primary" href="#contacto">Começar uma conversa ${icon('arrow')}</a><a class="button button-ghost" href="#projetos"><span class="play-icon">${icon('play')}</span> Ver o nosso olhar</a></div>
-            <div class="hero-proof"><span class="proof-line"></span><p>O digital é onde a atenção começa.<br /><strong>A relevância é onde o trabalho continua.</strong></p></div>
-          </div>
-          <div class="hero-visual">
-            <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-            <div class="hero-image-wrap"><img src="/assets/source/DdV01ZyP96A.jpg" alt="Retrato editorial de talento associado à Arquétipo Digital" /></div>
-            <div class="hero-stamp"><span>AD</span><small>IDEIAS COM<br />DIREÇÃO</small></div>
-            <div class="hero-caption"><span>01 / 06</span><span>ARQUÉTIPO DIGITAL</span></div>
-          </div>
+        <section class="hero section-wrap">
+          <div class="hero-copy"><p class="eyebrow pill-label">Criatividade · Inovação · Impacto</p><h1>Arquétipo Digital<br /><span>Ideias que conectam.</span></h1><p class="hero-lede">Uma agência criativa angolana que transforma ideias em experiências digitais, culturais e inovadoras.</p><div class="hero-actions"><a class="button button-primary" href="#projetos">Conhece o nosso trabalho ${arrow()}</a><a class="video-link" href="${official.hero}" target="_blank" rel="noreferrer"><span>${play()}</span> Ver vídeo</a></div><div class="hero-values"><span>✦</span><p>Da influência à referência.<br /><b>Estratégia com contexto.</b></p></div></div>
+          <div class="hero-media"><div class="glow glow-a"></div><div class="glow glow-b"></div><div class="video-shell"><iframe src="https://www.instagram.com/reel/DgFbHC6R4_B/embed/" title="Vídeo oficial sobre a Arquétipo Digital" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe><a class="video-badge" href="${official.hero}" target="_blank" rel="noreferrer">${play()} <span>Vídeo oficial<br />do Instagram</span></a></div></div>
         </section>
 
-        <section class="manifesto-band section-padding" aria-label="Manifesto">
-          <div class="manifesto-intro"><p class="eyebrow">O nosso ponto de partida</p><span class="big-index">01</span></div>
-          <div class="manifesto-text"><p>Há marcas com presença. E há marcas que <em>ocupam espaço</em> na cabeça das pessoas.</p><p class="manifesto-note">Nós trabalhamos nessa passagem — entre aparecer e significar.</p></div>
-          <div class="manifesto-aside"><span class="mini-star">✳</span><p>Uma agência feita em Angola, com olhos no mundo e os pés no contexto.</p></div>
-        </section>
+        <section class="work-strip section-wrap" id="projetos"><div class="section-intro"><p class="eyebrow">O nosso trabalho</p><h2>Projectos que<br /><span>inspiram.</span></h2><a class="text-link" href="#galeria">Ver todos os projectos ${arrow()}</a></div><div class="strip-cards"><a href="${official.hero}" target="_blank" rel="noreferrer"><span>${play()}</span><b>Conteúdo<br />& carreira</b></a><a href="${official.strategy}" target="_blank" rel="noreferrer"><span>${play()}</span><b>Estratégia<br />& campanhas</b></a><a href="${official.talent}" target="_blank" rel="noreferrer"><span>${play()}</span><b>Agenciamento<br />& parcerias</b></a></div></section>
 
-        <section class="services section-padding" id="servicos" aria-labelledby="services-title">
-          <div class="section-heading"><div><p class="eyebrow">O que fazemos</p><h2 id="services-title">A ideia é só<br /><span>o começo.</span></h2></div><p class="section-intro">Unimos visão, execução e relações para transformar intenção em presença.</p></div>
-          <div class="services-grid">${services.map(serviceMarkup).join('')}</div>
-          <div class="section-footer"><p>Não encontraste o que procuras? Talvez seja precisamente por aí que devemos começar.</p><a class="text-link" href="#contacto">Falar connosco <span>${icon('arrow')}</span></a></div>
-        </section>
+        <section class="about section-wrap" id="sobre"><div class="about-copy"><p class="eyebrow pill-label">Sobre nós</p><h2>Mais que uma agência,<br /><span>um movimento.</span></h2><p>A Arquétipo Digital é uma agência criativa angolana que trabalha na intersecção entre influência, estratégia, conteúdo e relações. Criada para explorar melhor o universo digital e transformar presença em impacto.</p><a class="button button-primary" href="${official.profile}" target="_blank" rel="noreferrer">Conhece a nossa história ${arrow()}</a></div><div class="about-side"><div class="official-card"><img src="./assets/arquetipo-logo-reference.png" alt="Logótipo oficial da Arquétipo Digital" /><p>Conteúdo oficial, pessoas reais e projectos em construção.</p><a href="${official.profile}" target="_blank" rel="noreferrer">@arquetipodigital.ao ${arrow()}</a></div><div class="principles"><article><span>✦</span><b>Missão</b><p>Inspirar e transformar ideias em experiências digitais.</p></article><article><span>◈</span><b>Visão</b><p>Ser referência na indústria criativa digital em Angola.</p></article><article><span>✣</span><b>Valores</b><p>Inovação, colaboração e impacto social.</p></article></div></div></section>
 
-        <section class="split-audience section-padding" aria-label="Para quem trabalhamos">
-          <div class="audience-card audience-brand" id="marcas"><div class="audience-top"><span class="eyebrow">Para marcas</span><span class="audience-index">02A</span></div><div class="audience-content"><h2>Mais do que<br /><em>marketing.</em></h2><p>Construímos clareza, campanhas e conteúdo para empresas que querem fazer parte da conversa certa.</p><a class="circle-link" href="#contacto" aria-label="Falar sobre a sua marca">${icon('arrow')}</a></div><div class="audience-shape shape-grid"></div></div>
-          <div class="audience-card audience-talent" id="talentos"><div class="audience-top"><span class="eyebrow">Para talentos</span><span class="audience-index">02B</span></div><div class="audience-content"><h2>A tua voz.<br /><em>O próximo nível.</em></h2><p>Agenciamento, carreira e oportunidades para criadores que querem transformar influência em percurso.</p><a class="circle-link" href="#contacto" aria-label="Quero saber mais sobre agenciamento">${icon('arrow')}</a></div><div class="audience-shape shape-spark">✳</div></div>
-        </section>
+        <section class="services section-wrap" id="servicos"><div class="section-heading"><div><p class="eyebrow pill-label">Soluções criativas</p><h2>Os nossos<br /><span>serviços.</span></h2></div><p>Da ideia ao impacto, oferecemos serviços que conectam marcas, pessoas e oportunidades.</p></div><div class="services-grid">${services.map(serviceCard).join('')}</div><div class="service-banner"><div><b>Vamos transformar a tua ideia<br />em algo extraordinário.</b><span>✦</span></div><a class="button button-light" href="#contacto">Fala connosco ${arrow()}</a></div></section>
 
-        <section class="projects section-padding" id="projetos" aria-labelledby="projects-title">
-          <div class="section-heading projects-heading"><div><p class="eyebrow">Projectos & possibilidades</p><h2 id="projects-title">O trabalho<br /><span>fala primeiro.</span></h2></div><div class="project-filters" role="group" aria-label="Filtrar projetos"><button class="filter-button is-active" data-filter="todos">Tudo</button><button class="filter-button" data-filter="estrategia">Estratégia</button><button class="filter-button" data-filter="conteudo">Conteúdo</button><button class="filter-button" data-filter="talentos">Talentos</button></div></div>
-          <div class="projects-grid">${projects.map(projectMarkup).join('')}</div>
-          <div class="projects-note"><span class="mini-star">✳</span><p>O portfólio está a crescer. O próximo projecto pode começar aqui.</p></div>
-        </section>
+        <section class="gallery section-wrap" id="galeria"><div class="section-heading"><div><p class="eyebrow pill-label">Portefólio oficial</p><h2>Ideias que se<br /><span>tornam realidade.</span></h2></div><p>Conteúdo público e trabalhos publicados nos canais oficiais da Arquétipo Digital.</p></div><div class="filter-row"><button class="filter is-active" data-filter="todos">Todos</button><button class="filter" data-filter="videos">Vídeos</button><button class="filter" data-filter="campanhas">Campanhas</button><button class="filter" data-filter="talentos">Talentos</button></div><div class="media-grid">${media.map(mediaCard).join('')}</div></section>
 
-        <section class="about section-padding" id="sobre" aria-labelledby="about-title">
-          <div class="about-image"><img src="/assets/source/DgFbHC6R4_B.jpg" alt="Retrato editorial de comunicação e influência associado à Arquétipo Digital" loading="lazy" /><span class="image-note">Pessoas antes de plataformas.</span></div>
-          <div class="about-copy"><p class="eyebrow">Sobre a Arquétipo</p><h2 id="about-title">Local é um ponto<br />de vista. <span>Não um limite.</span></h2><p>Nasceu em Luanda, com uma pergunta simples: e se influência, estratégia e execução trabalhassem do mesmo lado?</p><p>A Arquétipo Digital é uma agência para marcas e talentos que querem presença com intenção. Pensamos no contexto, cuidamos do detalhe e construímos relações que vão além da campanha.</p><div class="about-signature"><span class="signature-mark">A°</span><div><strong>Arquétipo Digital</strong><small>Estratégia com identidade.</small></div></div></div>
-        </section>
-
-        <section class="contact section-padding" id="contacto" aria-labelledby="contact-title">
-          <div class="contact-copy"><p class="eyebrow">Vamos conversar</p><h2 id="contact-title">Tens uma ideia?<br /><span>Vamos dar-lhe forma.</span></h2><p>Conta-nos onde estás e o que queres construir. Respondemos com o próximo passo.</p><div class="contact-email"><span class="mini-label">Email comercial</span><a href="mailto:arquetipodigitalcontacto@gmail.com">arquetipodigitalcontacto<br />@gmail.com</a></div><div class="socials"><a href="https://www.instagram.com/arquetipodigital.ao/" target="_blank" rel="noreferrer" aria-label="Instagram">${icon('instagram')}</a><a href="https://www.tiktok.com/@jessiemadalena" target="_blank" rel="noreferrer" aria-label="TikTok">${icon('tiktok')}</a><a href="https://ao.linkedin.com/in/arqu%C3%A9tipo-digital-298137403" target="_blank" rel="noreferrer" aria-label="LinkedIn">${icon('linkedin')}</a></div></div>
-          <form class="contact-form" id="briefing-form"><div class="form-kicker"><span>FORMULÁRIO DE BRIEFING</span><span>03 / 03</span></div><label>O teu nome<input name="name" type="text" placeholder="Como te podemos tratar?" required /></label><label>O teu email<input name="email" type="email" placeholder="nome@empresa.com" required /></label><label>Quero falar sobre<select name="topic"><option value="marca">A minha marca</option><option value="talento">O meu percurso enquanto talento</option><option value="parceria">Uma parceria</option><option value="outro">Outra ideia</option></select></label><label>Conta-nos um pouco<textarea name="message" rows="3" placeholder="O que gostarias de construir?"></textarea></label><button class="button button-dark" type="submit">Enviar briefing ${icon('arrow')}</button><p class="form-status" role="status" aria-live="polite"></p></form>
-        </section>
+        <section class="contact section-wrap" id="contacto"><div class="contact-copy"><p class="eyebrow pill-label">Fala connosco</p><h2>Estamos<br /><span>sempre por perto.</span></h2><p>Tem alguma ideia, projecto ou pergunta? Entre em contacto connosco. Será um prazer conversar.</p><div class="contact-links"><a href="mailto:arquetipodigitalcontacto@gmail.com">✉ <span>Enviar um e-mail</span></a><a href="${official.profile}" target="_blank" rel="noreferrer">${instagram()} <span>Seguir no Instagram</span></a></div></div><form class="contact-form" id="contact-form"><h3>Enviar mensagem</h3><label>Nome completo<input name="name" required placeholder="Como te podemos tratar?" /></label><label>E-mail<input name="email" type="email" required placeholder="nome@empresa.com" /></label><label>Mensagem<textarea name="message" required rows="4" placeholder="Conta-nos um pouco sobre a tua ideia."></textarea></label><button class="button button-primary" type="submit">Enviar mensagem ${arrow()}</button><p class="form-status" role="status" aria-live="polite"></p></form></section>
       </main>
-
-      <footer class="site-footer section-padding"><div class="footer-top"><a class="brand brand-footer" href="#topo"><span class="brand-mark">A<span>°</span></span><span class="brand-name">ARQUÉTIPO<br /><em>DIGITAL</em></span></a><p>Da influência à referência.<br />Luanda, Angola.</p><a class="back-top" href="#topo">Voltar ao topo ${icon('arrow')}</a></div><div class="footer-bottom"><span>© 2026 Arquétipo Digital</span><span>Estratégia · Conteúdo · Influência</span><span>Feito para deixar marca.</span></div></footer>
+      <footer class="site-footer"><div><a class="brand" href="#inicio"><img src="./assets/arquetipo-logo-reference.png" alt="Arquétipo Digital" /></a><p>Juntos, construímos o digital em Angola.</p></div><nav aria-label="Navegação do rodapé"><a href="#inicio">Início</a><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#projetos">Projectos</a><a href="#contacto">Contacto</a></nav><div class="footer-social"><a href="${official.profile}" target="_blank" rel="noreferrer">${instagram()}</a><span>© 2026 Arquétipo Digital</span></div></footer>
     </div>`;
 
-  const menuButton = document.querySelector('.menu-button');
+  const menu = document.querySelector('.menu-button');
   const nav = document.querySelector('.main-nav');
-  menuButton.addEventListener('click', () => { const open = menuButton.getAttribute('aria-expanded') === 'true'; menuButton.setAttribute('aria-expanded', String(!open)); nav.classList.toggle('is-open', !open); });
-  document.querySelectorAll('.main-nav a').forEach((link) => link.addEventListener('click', () => { nav.classList.remove('is-open'); menuButton.setAttribute('aria-expanded', 'false'); }));
-
-  const filterButtons = document.querySelectorAll('.filter-button');
-  filterButtons.forEach((button) => button.addEventListener('click', () => { filterButtons.forEach((item) => item.classList.remove('is-active')); button.classList.add('is-active'); const filter = button.dataset.filter; document.querySelectorAll('.project-card').forEach((card) => { card.hidden = filter !== 'todos' && card.dataset.projectType !== filter; }); }));
-
-  document.querySelector('#briefing-form').addEventListener('submit', (event) => { event.preventDefault(); const status = event.currentTarget.querySelector('.form-status'); status.textContent = 'Briefing recebido nesta demonstração. O próximo passo é levar esta conversa para o email comercial.'; event.currentTarget.reset(); });
+  menu.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') === 'true'; menu.setAttribute('aria-expanded', String(!open)); nav.classList.toggle('is-open', !open); });
+  nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { nav.classList.remove('is-open'); menu.setAttribute('aria-expanded', 'false'); }));
+  document.querySelectorAll('.filter').forEach((button) => button.addEventListener('click', () => { document.querySelectorAll('.filter').forEach((b) => b.classList.remove('is-active')); button.classList.add('is-active'); const value = button.dataset.filter; document.querySelectorAll('.media-card').forEach((card) => { card.hidden = value !== 'todos' && card.dataset.category !== value; }); }));
+  document.querySelector('#contact-form').addEventListener('submit', (event) => { event.preventDefault(); const status = event.currentTarget.querySelector('.form-status'); status.textContent = 'Mensagem preparada. Para concluir o envio, usa o email comercial ou o Instagram oficial.'; event.currentTarget.reset(); });
 }
-
 render();

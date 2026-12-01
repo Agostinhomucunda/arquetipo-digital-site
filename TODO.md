@@ -11,5 +11,6 @@
 - [x] Criar uma secção de contacto com email comercial, links oficiais de redes sociais e formulário simples de pedido de informação.
 - [x] Aplicar direção visual responsiva com roxo como cor de assinatura, fotografia editorial, tipografia contemporânea, composição assimétrica e ritmo de creator economy.
 - [x] Manter navegação clara, HTML semântico, acessibilidade base e estrutura preparada para futuras funcionalidades comerciais e operacionais.
-- [x] Usar apenas assets públicos identificáveis da Arquétipo Digital/Jessie Madalena como placeholders editoriais, registando as fontes e deixando indicação para substituição por assets aprovados.
+- [x] Usar assets públicos identificáveis da Arquétipo Digital/Jessie Madalena, recolhidos com sessão autorizada, registando fontes e links oficiais.
+- [x] Substituir embeds vazios do Instagram na primeira dobra e no portefólio por imagens locais reais, mantendo os links para as publicações originais.
 - [x] Preparar o projeto para checkpoint no repositório canónico e futura ligação/publicação via GitHub.

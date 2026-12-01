@@ -9,3 +9,15 @@
 O Instagram confirmou publicamente o posicionamento “DA INFLUÊNCIA À REFERÊNCIA” e “Agenciamento & estratégia”. A publicação DgFbHC6R4_B confirmou gestão de carreiras, estratégias, gestão de social media, produção de conteúdo, edição, negociação e prospecção com marcas. A publicação DfhJ8v1xG4W confirmou consultoria, agenciamento, gestão de campanhas e gestão de social media.
 
 A homepage usa embeds e links para publicações oficiais, em vez de screenshots/cortes antigos. O envio real do formulário continua dependente de backend ou serviço de email; a demonstração informa o próximo canal oficial.
+
+## Assets locais recolhidos com sessão autenticada
+
+- `assets/instagram/creator-collab.jpg` — retrato de criadora para a composição principal.
+- `assets/instagram/angolaexperience.jpg` — imagem de projecto/campanha para a composição principal.
+- `assets/instagram/agency-introduction.jpg` — publicação sobre a origem e os serviços da agência.
+- `assets/instagram/consulting-campaign.jpg` — conteúdo de consultoria e campanhas.
+- `assets/instagram/talent-announcement.jpg` — anúncio de talento/agenciamento.
+- `assets/instagram/event-backstage.jpg` — bastidores de cobertura e produção.
+- `assets/instagram/brand-talent-impact.jpg` — conteúdo sobre ligação entre marcas e talentos.
+
+Os ficheiros foram recolhidos a partir do perfil autenticado disponibilizado pelo proprietário da marca e são usados como material editorial do site. Cada cartão mantém também um link para a publicação original no Instagram.

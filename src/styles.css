@@ -95,3 +95,15 @@
   .contact-action{padding:.68rem .72rem;font-size:.72rem}
   .contact-action>svg:last-child{width:.75rem;height:.75rem}
 }
+
+/* Large-screen correction: keep the editorial scale controlled on wide desktop displays. */
+@media(min-width:1200px){
+  h1{font-size:clamp(3.8rem,5.35vw,5.9rem);max-width:680px}
+  h2{font-size:clamp(2.8rem,4.35vw,4.55rem)}
+  .hero{gap:3.5rem;padding-top:4rem;padding-bottom:4rem}
+  .hero-media{min-height:32rem}
+  .hero-collage{height:32rem}
+  .hero-video-shell{inset:1rem 1.5rem 1rem 2.5rem}
+  .hero-photo-small{width:9rem;height:12.5rem}
+  .section-heading{margin-bottom:2.4rem}
+}

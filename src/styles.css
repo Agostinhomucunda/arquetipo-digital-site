@@ -131,3 +131,19 @@
   .brand-lockup img{width:2.65rem;height:1.08rem}
   .brand-lockup span{font-size:.7rem!important}
 }
+
+
+/* Subtle 3D depth: layered surfaces, controlled lift and a soft light edge. */
+.service-card,.audience-card,.person-card,.official-card,.contact-form,.media-frame{box-shadow:0 18px 34px rgba(0,0,0,.18),0 2px 0 rgba(255,255,255,.06) inset;transform-style:preserve-3d}
+.service-card:hover,.audience-card:hover,.person-card:hover{transform:translateY(-6px) rotateX(1deg);box-shadow:0 24px 46px rgba(27,5,69,.34),0 2px 0 rgba(255,255,255,.1) inset}
+.service-card:before,.audience-card:before{background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(10,5,29,.28) 22%,rgba(8,5,26,.92) 78%);}
+.service-card:hover:before,.audience-card:hover:before{background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(24,8,60,.2),rgba(8,5,26,.84) 78%)}
+.hero-photo-small.brand-photo,.hero-video-shell{box-shadow:0 26px 60px rgba(35,5,77,.4),0 1px 0 rgba(255,255,255,.22) inset}
+.button-primary,.button-light,.header-cta{box-shadow:0 9px 20px rgba(81,16,174,.25),0 1px 0 rgba(255,255,255,.35) inset}
+.contact-action>svg{width:1.2rem;height:1.2rem;stroke:none}
+.contact-action:first-child>svg{color:#25D366}
+.contact-action:nth-child(2)>svg{color:#EA4335}
+@media(max-width:680px){
+  .service-card:hover,.audience-card:hover,.person-card:hover{transform:translateY(-3px)}
+  .service-card,.audience-card,.person-card,.official-card,.contact-form,.media-frame{box-shadow:0 12px 25px rgba(0,0,0,.17),0 1px 0 rgba(255,255,255,.06) inset}
+}

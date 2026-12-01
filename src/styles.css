@@ -112,3 +112,9 @@
 .hero-photo-small.brand-photo{display:grid;place-items:center;padding:1rem;background:radial-gradient(circle at 35% 20%,rgba(192,96,255,.7),transparent 42%),linear-gradient(145deg,#3f0f88,#100624 78%);border-color:rgba(255,255,255,.42)}
 .hero-photo-small.brand-photo:before{content:'ARP';position:absolute;inset:.55rem;border:1px solid rgba(255,255,255,.28);border-radius:.75rem;color:rgba(255,255,255,.55);font:600 .58rem var(--mono);display:grid;place-items:end start;padding:.5rem;z-index:1;pointer-events:none}
 .hero-photo-small.brand-photo img{position:relative;z-index:2;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:center;filter:brightness(0) invert(1);opacity:.96}
+
+
+/* Official ARP lockup for the upper hero banner. */
+.hero-photo-small.brand-photo{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.65rem;padding:1rem;background:radial-gradient(circle at 35% 20%,rgba(192,96,255,.7),transparent 42%),linear-gradient(145deg,#3f0f88,#100624 78%);border-color:rgba(255,255,255,.42)}
+.hero-photo-small.brand-photo img{position:relative;z-index:2;width:82%;height:auto;max-height:none;object-fit:contain;object-position:center;filter:none;opacity:.98}
+.hero-photo-small.brand-photo span{position:relative;z-index:2;color:#fff;text-align:center;font:600 .52rem/1.05 var(--mono);letter-spacing:.12em}

@@ -19,8 +19,9 @@ A homepage usa embeds e links para publicações oficiais, em vez de screenshots
 - `assets/instagram/talent-announcement.jpg` — anúncio de talento/agenciamento.
 - `assets/instagram/event-backstage.jpg` — bastidores de cobertura e produção.
 - `assets/instagram/brand-talent-impact.jpg` — conteúdo sobre ligação entre marcas e talentos.
+- `assets/instagram/talents/deezy-profile-post.jpg` — fotografia publicada no perfil oficial de Deezy (`@txoboydeezyoficial`), usada no cartão de talento e na composição superior.
 
-Os ficheiros foram recolhidos a partir do perfil autenticado disponibilizado pelo proprietário da marca e são usados como material editorial do site. Cada cartão mantém também um link para a publicação original no Instagram.
+Os ficheiros foram recolhidos a partir dos perfis autenticados disponibilizados pelo proprietário da marca e são usados como material editorial do site. Os vídeos e fotografias apresentados dentro do site são locais; os links oficiais continuam apenas como referência de origem quando aplicável.
 
 ## Vídeos locais
 

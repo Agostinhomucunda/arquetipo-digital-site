@@ -17,3 +17,5 @@
 
 - [x] Descarregar e optimizar vídeos oficiais em MP4, servir a reprodução directamente no site e preparar posters locais para desktop e mobile.
 - [x] Ajustar o enquadramento responsivo dos vídeos para evitar cortes indevidos em ecrãs pequenos.
+- [x] Acrescentar uma camada editorial com fotografias locais de talento, direcção criativa e bastidores, incluindo um retrato limpo do Deezy.
+- [x] Substituir cartões abstractos de projecto por composições fotográficas responsivas e preservar o monograma “AD” como detalhe de marca.

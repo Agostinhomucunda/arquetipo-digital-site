@@ -1,3 +1,3 @@
 export default {
-  logoUrl: "https://files.manuscdn.com/user_upload_by_module/session_file/310519664108621253/egtoKboJHTynqmRP.jpg"
+  logoUrl: "https://agostinhomucunda.github.io/arquetipo-digital-site/assets/arquetipo-logo-reference.png"
 };

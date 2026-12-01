@@ -1,10 +1,3 @@
-import creatorCollab from '../assets/instagram/creator-collab.jpg';
-import angolaExperience from '../assets/instagram/angolaexperience.jpg';
-import agencyIntroduction from '../assets/instagram/agency-introduction.jpg';
-import consultingCampaign from '../assets/instagram/consulting-campaign.jpg';
-import talentAnnouncement from '../assets/instagram/talent-announcement.jpg';
-import eventBackstage from '../assets/instagram/event-backstage.jpg';
-import brandTalentImpact from '../assets/instagram/brand-talent-impact.jpg';
 const official = {
   profile: 'https://www.instagram.com/arquetipodigital.ao/',
   hero: 'https://www.instagram.com/jessimadalena/reel/DgFbHC6R4_B/',
@@ -23,12 +16,12 @@ const services = [
 ];
 
 const media = [
-  { category: 'videos', label: 'Conteúdo & carreira', title: 'O universo digital começa aqui.', text: 'A origem da agência e os serviços que ligam pessoas, conteúdo e oportunidades.', href: official.hero, image: agencyIntroduction },
-  { category: 'campanhas', label: 'Consultoria & campanhas', title: 'Marketing em Angola é confiança.', text: 'Estratégia, campanhas e gestão para marcas que querem comunicar com contexto.', href: official.strategy, image: consultingCampaign },
-  { category: 'talentos', label: 'Agenciamento', title: 'Uma nova era começa agora.', text: 'Talentos com identidade, percurso e oportunidades para crescer com intenção.', href: official.talent, image: talentAnnouncement },
-  { category: 'campanhas', label: 'Bastidores', title: 'Da estratégia à execução.', text: 'Cobertura, produção e presença real nos momentos que fazem uma marca acontecer.', href: 'https://www.instagram.com/jessimadalena/reel/De_tsiPI4Bd/', image: eventBackstage },
-  { category: 'videos', label: 'Marcas & talentos', title: 'Conexões que geram impacto.', text: 'Pontes entre marcas, criadores e comunidades que partilham a mesma visão.', href: 'https://www.instagram.com/jessimadalena/reel/DfW3e6GxtrB/', image: brandTalentImpact },
-  { category: 'talentos', label: 'Projectos', title: 'Pessoas reais. Trabalho com intenção.', text: 'Conteúdo que torna visível o talento, a mensagem e a próxima oportunidade.', href: 'https://www.instagram.com/jessimadalena/reel/De1qrCLRd6v/', image: creatorCollab },
+  { category: 'videos', label: 'Conteúdo & carreira', title: 'O universo digital começa aqui.', text: 'A origem da agência e os serviços que ligam pessoas, conteúdo e oportunidades.', href: official.hero, image: './assets/instagram/agency-introduction.jpg' },
+  { category: 'campanhas', label: 'Consultoria & campanhas', title: 'Marketing em Angola é confiança.', text: 'Estratégia, campanhas e gestão para marcas que querem comunicar com contexto.', href: official.strategy, image: './assets/instagram/consulting-campaign.jpg' },
+  { category: 'talentos', label: 'Agenciamento', title: 'Uma nova era começa agora.', text: 'Talentos com identidade, percurso e oportunidades para crescer com intenção.', href: official.talent, image: './assets/instagram/talent-announcement.jpg' },
+  { category: 'campanhas', label: 'Bastidores', title: 'Da estratégia à execução.', text: 'Cobertura, produção e presença real nos momentos que fazem uma marca acontecer.', href: 'https://www.instagram.com/jessimadalena/reel/De_tsiPI4Bd/', image: './assets/instagram/event-backstage.jpg' },
+  { category: 'videos', label: 'Marcas & talentos', title: 'Conexões que geram impacto.', text: 'Pontes entre marcas, criadores e comunidades que partilham a mesma visão.', href: 'https://www.instagram.com/jessimadalena/reel/DfW3e6GxtrB/', image: './assets/instagram/brand-talent-impact.jpg' },
+  { category: 'talentos', label: 'Projectos', title: 'Pessoas reais. Trabalho com intenção.', text: 'Conteúdo que torna visível o talento, a mensagem e a próxima oportunidade.', href: 'https://www.instagram.com/jessimadalena/reel/De1qrCLRd6v/', image: './assets/instagram/creator-collab.jpg' },
 ];
 
 function arrow() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>'; }

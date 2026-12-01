@@ -1,5 +1,3 @@
-import './styles.css';
-
 const services = [
   { number: '01', title: 'Estratégia & consultoria', text: 'Clareza para decidir onde estar, como falar e o que fazer a seguir.', tags: ['Posicionamento', 'Planeamento', 'Consultoria'], tone: 'lilac' },
   { number: '02', title: 'Branding', text: 'Identidades com personalidade, direção e espaço para crescer.', tags: ['Identidade', 'Direção criativa', 'Brand voice'], tone: 'ink' },

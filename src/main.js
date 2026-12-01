@@ -10,9 +10,9 @@ const services = [
 ];
 
 const projects = [
-  { title: 'Campanhas que aproximam', meta: 'Campanhas / Influência', text: 'Ligamos marcas a pessoas com voz, contexto e capacidade de criar conversa.', image: '/assets/source/DgFbHC6R4_B.jpg', type: 'conteudo', accent: 'violet' },
-  { title: 'Presença com personalidade', meta: 'Agenciamento / Talentos', text: 'Acompanhamos carreiras e criamos espaço para o talento ser reconhecido.', image: '/assets/source/DdV01ZyP96A.jpg', type: 'talentos', accent: 'lime' },
-  { title: 'Marketing sem tradução', meta: 'Estratégia / Social media', text: 'Pensamos comunicação para o lugar onde as marcas realmente vivem.', image: '/assets/source/DfhJ8v1xG4W.jpg', type: 'estrategia', accent: 'rose' },
+  { title: 'Campanhas que aproximam', meta: 'Campanhas / Influência', text: 'Ligamos marcas a pessoas com voz, contexto e capacidade de criar conversa.', image: './assets/source/DgFbHC6R4_B.jpg', type: 'conteudo', accent: 'violet' },
+  { title: 'Presença com personalidade', meta: 'Agenciamento / Talentos', text: 'Acompanhamos carreiras e criamos espaço para o talento ser reconhecido.', image: './assets/source/DdV01ZyP96A.jpg', type: 'talentos', accent: 'lime' },
+  { title: 'Marketing sem tradução', meta: 'Estratégia / Social media', text: 'Pensamos comunicação para o lugar onde as marcas realmente vivem.', image: './assets/source/DfhJ8v1xG4W.jpg', type: 'estrategia', accent: 'rose' },
 ];
 
 function icon(name) {

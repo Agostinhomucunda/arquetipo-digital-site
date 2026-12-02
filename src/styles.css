@@ -164,3 +164,25 @@ body:before,.glow,.official-card:after,.person-card:after,.audience-card:after{d
 .card-brand-mark,.person-stamp{display:none!important}
 .audience-card:before{width:auto;height:auto;inset:0;border:0;box-shadow:none;border-radius:0}
 @media(max-width:680px){.principle-index{margin:0!important}.hero-rule{width:1.5rem}}
+
+
+/* Final responsive guardrails: keep the editorial composition compact and stable. */
+@media(min-width:1001px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:2.75rem}
+  .hero h1{font-size:clamp(3.5rem,5vw,5.4rem);max-width:650px}
+  .hero-media{min-height:30rem}
+  .hero-collage{height:30rem}
+  .media-frame{height:21rem}
+  .people-grid{grid-template-columns:1.08fr .92fr .92fr}
+}
+@media(max-width:680px){
+  .hero{gap:2rem;padding-top:2.5rem;padding-bottom:3rem}
+  .hero h1{font-size:clamp(2.7rem,13vw,4rem);max-width:100%}
+  .hero-media{min-height:22rem}
+  .hero-collage{height:22rem}
+  .hero-video-shell{inset:.7rem 1rem .4rem 2rem}
+  .video-shell{height:22rem}
+  .video-frame{height:18rem}
+  .media-frame{height:18rem}
+  .person-image,.person-deezy .person-image{min-height:9rem}
+}

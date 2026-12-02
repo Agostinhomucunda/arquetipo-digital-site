@@ -147,3 +147,20 @@
   .service-card:hover,.audience-card:hover,.person-card:hover{transform:translateY(-3px)}
   .service-card,.audience-card,.person-card,.official-card,.contact-form,.media-frame{box-shadow:0 12px 25px rgba(0,0,0,.17),0 1px 0 rgba(255,255,255,.06) inset}
 }
+
+
+/* Art-direction pass: remove decorative/template signals and keep only structural design. */
+body:before,.glow,.official-card:after,.person-card:after,.audience-card:after{display:none!important}
+.hero-photo-small.brand-photo,.service-banner{background:#32106e!important;background-image:none!important}
+.hero-video-shell:after,.strip-card-image:after{background:rgba(8,5,26,.52)!important}
+.service-card:before,.audience-card:before{background:rgba(8,5,26,.68)!important;backdrop-filter:none}
+.service-card:hover:before,.audience-card:hover:before{background:rgba(8,5,26,.58)!important}
+.person-card{background:#160b35!important}
+.button-primary,.button-light,.header-cta{background:var(--purple)!important;box-shadow:0 8px 18px rgba(0,0,0,.2),0 1px 0 rgba(255,255,255,.2) inset}
+.service-banner{box-shadow:0 14px 28px rgba(0,0,0,.22)}
+.hero-values{gap:1rem}
+.hero-rule{display:block;width:2rem;height:1px;background:var(--purple-2);flex:0 0 auto}
+.principle-index{display:block!important;color:var(--purple-2);font:500 .62rem var(--mono)!important;letter-spacing:.08em;margin-bottom:1.4rem!important}
+.card-brand-mark,.person-stamp{display:none!important}
+.audience-card:before{width:auto;height:auto;inset:0;border:0;box-shadow:none;border-radius:0}
+@media(max-width:680px){.principle-index{margin:0!important}.hero-rule{width:1.5rem}}
